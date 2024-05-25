@@ -67,7 +67,36 @@ el archivo se exporta correctamente
 
 ![image](https://github.com/Firepants69/proyecto-principios-de-construccion/assets/131135211/71e9972a-496c-49c3-b60e-63962bcf6e90)
 
-archivo generado por exportar
+Archivo generado por exportar
 
 ![image](https://github.com/Firepants69/proyecto-principios-de-construccion/assets/131135211/1fc6c286-2144-4583-898d-cfd4bad8f422)
 
+# Guarda los contactos al iniciar el programa
+
+La clase AddressBook en el constructor siempre importa un archivo .json llamado contactos.json, también este archivo se modifica dependiendo de si agregas o eliminas direcciones en el programa.
+
+Para este ejemplo he tomado una libreta con una dirección.
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/4cddfd35-4898-4372-941c-eeac00cb9ddc)
+
+El archivo contactos.json en este momento luce asi:
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/837992da-673b-4eae-8717-4ea965096cbc)
+
+Ahora agregamos una nueva dirección.
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/27064974-64d0-4c8e-ae34-0c755e9bde07)
+
+Ahora tras agregar una nueva dirección el archivo contactos.json luce así:
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/5b921da6-91de-4c76-a140-b986fe5c128d)
+
+Ahora eliminamos el contacto llamado rafael y el archivo contactos.json luce así:
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/f2459665-66a6-47c2-acca-7f7c6f54c73c)
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/53f11599-6584-4ac0-b1a5-bf6de1d38d26)
+
+Ahora cerramos y abrimos el programa y el registro de nombre hernesto sigue en la libreta.
+
+![image](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/db9b7ecb-08d2-4e01-93c4-7b6776677bc0)
