@@ -1,3 +1,3 @@
 # Diagrama UML con todas las clases
 
-![Sin título](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/8d172b07-2bbb-4826-aa9d-558e32c7550a)
+![Untitled diagram-2024-06-06-204159](https://github.com/Firepants69/Merlin_LibretaDirecciones/assets/131135211/840513d6-41cd-4d4a-91d7-92c5c97b4b34)
